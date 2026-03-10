@@ -23,6 +23,7 @@ export default function Second() {
   const testimonial14 = useInView({ threshold: 0.2 });
   const testimonial15 = useInView({ threshold: 0.2 });
   const testimonial16 = useInView({ threshold: 0.2 });
+  const testimonial17 = useInView({ threshold: 0.2 });
   return (
     <>
       <section>
@@ -177,7 +178,7 @@ export default function Second() {
                 </p>
                 <div className="w-full flex items-center gap-5">
                   <Image
-                    src="/assests/testimonials/vivek-testi.jpg"
+                    src="/assests/testimonials/Vivek-testi.jpg"
                     className="w-[70px] h-auto rounded-full"
                     width={1000}
                     height={1000}
@@ -514,9 +515,11 @@ export default function Second() {
                   testimonial11.isVisible ? "show" : ""
                 } bg-[var(--lgreen2)]`}
               >
-                
                 <h3 className=" text-[var(--dgreen)]  font-medium mb-5">
-                  With a strong ‘Right First Time’ mindset, Vinod led the rural expansion using a custom-developed Village Potential Index—a data-driven framework tailored to the company’s unique context and category dynamics.
+                  With a strong ‘Right First Time’ mindset, Vinod led the rural
+                  expansion using a custom-developed Village Potential Index—a
+                  data-driven framework tailored to the company’s unique context
+                  and category dynamics.
                 </h3>
                 <p className="text-black mb-8">
                   Vinod has been instrumental in shaping and leading the
@@ -547,7 +550,7 @@ export default function Second() {
 
                   <div>
                     <h4 className="md:text-2xl text-xl font-semibold text-[var(--dgreen)]">
-                      Sunil Taldar 
+                      Sunil Taldar
                     </h4>
                     <p className=" text-[var(--dgreen)]">
                       MD & CEO Airtel Africa PLC
@@ -787,6 +790,62 @@ export default function Second() {
                     </h4>
                     <p className=" text-[var(--dgreen)]">
                       Managing Director – Indonesia, Mondelez International.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                ref={testimonial17.ref}
+                className={`fade-up ${
+                  testimonial17.isVisible ? "show" : ""
+                } bg-white`}
+              >
+                <h3 className=" text-[var(--dgreen)]  font-medium mb-5">
+                  what stands out in Jatin is his ability to articulate real
+                  issues using data and market intelligence, rather than
+                  assumptions and ensures that decisions are grounded in facts
+                  and field insight
+                </h3>
+                <p className="text-black mb-8">
+                  During Jatin’s tenure at Abbott Nutrition, I had the
+                  opportunity to observe his work closely as a skip-level
+                  leader. In a relatively short period, he demonstrated strong
+                  commercial maturity and a deep understanding of go-to-market
+                  dynamics across channels, bringing clarity and direction to
+                  complex business situations.
+                  <br />
+                  <br />
+                  What stood out was Jatin’s ability to articulate real issues
+                  using data and market intelligence, rather than assumptions.
+                  He communicated with openness and conviction, was willing to
+                  call out realities as they were, and ensured that decisions
+                  were grounded in facts and field insight.
+                  <br />
+                  <br />
+                  Jatin combines strategic thinking with a strong execution
+                  mindset. His understanding of sales systems, channel
+                  economics, and on-ground realities makes him particularly
+                  effective in advisory and transformation roles. These
+                  strengths translate well into his work as founder of
+                  LeapBridge, where practical, outcome-led consulting is
+                  essential.
+                </p>
+                <div className="w-full flex items-center gap-5">
+                  <Image
+                    src="/assests/testimonials/adityea-kapoor.jpeg"
+                    className="w-[70px] h-auto rounded-full"
+                    width={1000}
+                    height={1000}
+                    alt=""
+                  />
+
+                  <div>
+                    <h4 className="md:text-2xl text-xl font-semibold text-[var(--dgreen)]">
+                      Adityea Kapoor
+                    </h4>
+                    <p className=" text-[var(--dgreen)]">
+                      Divisional VP- Asia Pacific - Abbott Nutrition
                     </p>
                   </div>
                 </div>
